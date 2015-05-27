@@ -20,7 +20,8 @@ How do you want to create maps? How do you want to style them? Where does your d
 **Optional:**
 * XML via some REST-API / webservice
 * CSV from files
-* Where is the metadata coming from?
+
+Where is the metadata coming from? (scales, dimensions, units, licensing info etc.)
 
 ## Visualization Targets
 A unified way to target a number of rendering platforms
